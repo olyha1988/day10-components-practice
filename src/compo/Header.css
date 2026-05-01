@@ -1,0 +1,21 @@
+.Header {
+  text-align: center;
+  background-color: #f5f8ff;
+  padding: 30px;
+  border-radius: 12px;
+  margin: 20px;
+}
+.Header h1 {
+  color: #2c3e50;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+.Header p {
+  color: #555;
+  font-size: 18px;
+  margin: 5px 0;
+}
+.Header span {
+  color: #888;
+  font-size: 14px;
+}
